@@ -6494,11 +6494,11 @@ namespace CapriDesktop
                 planModelPicker.Chevron = true;
 
                 customNameLabel = Caption("Name", 372, 138, 180, 18, Mainframe.Type(9f), Rose);
-                customNameBox = Input(372, 158, 186, "My server", "Custom provider name");
+                customNameBox = Input(372, 158, 186, "FreeLLMAPI", "Custom provider name");
                 customAddressLabel = Caption("Address", 566, 138, 190, 18, Mainframe.Type(9f), Rose);
-                customAddressBox = Input(566, 158, 190, "http://localhost:1234/v1", "Provider base URL");
+                customAddressBox = Input(566, 158, 190, "http://localhost:3001/v1", "Provider base URL");
                 customKeyLabel = Caption("Key", 372, 192, 384, 18, Mainframe.Type(9f), Rose);
-                customKeyBox = Input(372, 212, 384, "Optional. Blank keeps or clears saved.", "Provider API key, optional");
+                customKeyBox = Input(372, 212, 384, "freellmapi-... key. Blank keeps saved.", "Provider API key, optional");
                 customKeyBox.Box.UseSystemPasswordChar = true;
                 customAddressBox.Box.TextChanged += delegate { if (!syncingSheet) { customKeyBox.Box.Clear(); UpdateSavedEnabled(); } };
                 customKeyBox.Box.TextChanged += delegate { if (!syncingSheet) UpdateSavedEnabled(); };

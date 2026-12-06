@@ -104,7 +104,7 @@ namespace CapriDesktop
 
         internal string BoardText()
         {
-            return "\nCapri's desktop board: CHESS. User is " + (You == 1 ? "white" : "black") + ", Capri is " + (You == 1 ? "black" : "white") + ". Level: " + Level + ".\nPosition (FEN): " + Board.Fen() + "\n" + Status + " " + Last + "\nSession: " + Score.Text + ".\nMoves use the mouse. mini_game also takes undo, again, hint, resign and close.\n";
+            return "\nNino's desktop board: CHESS. User is " + (You == 1 ? "white" : "black") + ", Nino is " + (You == 1 ? "black" : "white") + ". Level: " + Level + ".\nPosition (FEN): " + Board.Fen() + "\n" + Status + " " + Last + "\nSession: " + Score.Text + ".\nMoves use the mouse. mini_game also takes undo, again, hint, resign and close.\n";
         }
 
         internal static ToolArguments Input(string words)

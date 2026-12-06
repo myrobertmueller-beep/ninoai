@@ -1130,7 +1130,7 @@ namespace CapriDesktop
             {
                 thinking = new Thread(delegate()
                 {
-                    try { reaction = ask("You are Capri. Reply with one short line in your own voice, the way you'd say it out loud, with no quotes and no emojis.", "Someone just stuck a malware bomb sticker on the home page of your own little computer, the one that lives inside their PC. It fizzed, blew up, glitched your whole screen and made it reboot. It's back now. React to them."); }
+                    try { reaction = ask("You are Nino. Reply with one short line in your own voice, the way you'd say it out loud, with no quotes and no emojis.", "Someone just stuck a malware bomb sticker on the home page of your own little computer, the one that lives inside their PC. It fizzed, blew up, glitched your whole screen and made it reboot. It's back now. React to them."); }
                     catch (Exception) { reaction = null; }
                 }) { IsBackground = true, Name = "her computer bomb" };
                 thinking.Start();

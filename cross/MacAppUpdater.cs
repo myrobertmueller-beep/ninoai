@@ -311,7 +311,7 @@ exit 1
 
             Version mine = new Version(0, 9, 2, 0);
             Func<string, string, string> release = (tag, rest) => "{\"tag_name\":\"" + tag + "\",\"draft\":false,\"prerelease\":false,\"assets\":[" + rest + "]}";
-            Func<string, long, string> file = (name, size) => "{\"name\":\"" + name + "\",\"size\":" + size + ",\"browser_download_url\":\"https://github.com/lachydotmcg/capri-desktop/releases/download/v9/" + name + "\"}";
+            Func<string, long, string> file = (name, size) => "{\"name\":\"" + name + "\",\"size\":" + size + ",\"browser_download_url\":\"https://github.com/myrobertmueller-beep/ninoai/releases/download/v9/" + name + "\"}";
             string all = file(SiliconName, 64267881) + "," + file(IntelName, 66487919) + "," + file(LinuxAppImageUpdater.AppName, 59673080) + "," + file(LinuxAppImageUpdater.SumsName, 596);
             if (Pick(release("v0.9.2", all), mine, SiliconName) != null || Pick(release("v0.9.1", all), mine, IntelName) != null) throw new Exception("An older or the same release was offered on Mac.");
             LinuxUpdatePlan silicon = Pick(release("v0.9.3", all), mine, SiliconName), intel = Pick(release("v0.9.3", all), mine, IntelName);
@@ -447,7 +447,7 @@ exit 1
             int port;
             using (System.Net.Sockets.TcpListener probe = new System.Net.Sockets.TcpListener(IPAddress.Loopback, 0)) { probe.Start(); port = ((IPEndPoint)probe.LocalEndpoint).Port; probe.Stop(); }
             string prefix = "http://127.0.0.1:" + port + "/";
-            string downloads = prefix + "lachydotmcg/capri-desktop/releases/download/";
+            string downloads = prefix + "myrobertmueller-beep/ninoai/releases/download/";
             Func<string, bool> trusted = address => address != null && address.StartsWith(downloads, StringComparison.Ordinal) && !address.Contains("..", StringComparison.Ordinal);
             HttpListener server = new HttpListener();
             server.Prefixes.Add(prefix);
@@ -481,7 +481,7 @@ exit 1
                     if (Run("/usr/bin/ditto", 120, "-c", "-k", build, zip) != 0) throw new Exception("The fake release couldn't be zipped.");
                     byte[] bytes = File.ReadAllBytes(zip);
                     string hash = Convert.ToHexString(SHA256.HashData(bytes)).ToLowerInvariant();
-                    string tag = "/lachydotmcg/capri-desktop/releases/download/v" + version + "/";
+                    string tag = "/myrobertmueller-beep/ninoai/releases/download/v" + version + "/";
                     lock (served)
                     {
                         served[tag + name] = bytes;
@@ -514,7 +514,7 @@ exit 1
                 checks.Add("PASS mac update loopback download: a fake release server's zip is fetched, checked against SHA256SUMS.txt, unzipped and kept once; a current version clears it and a foreign address is refused");
 
                 fetched = Prepare(good, data, new Version(0, 9, 0), installed, zipName, trusted);
-                lock (served) served["/lachydotmcg/capri-desktop/releases/download/v9.9.9/" + LinuxAppImageUpdater.SumsName] = Encoding.UTF8.GetBytes(new string('1', 64) + "  " + zipName + "\n");
+                lock (served) served["/myrobertmueller-beep/ninoai/releases/download/v9.9.9/" + LinuxAppImageUpdater.SumsName] = Encoding.UTF8.GetBytes(new string('1', 64) + "  " + zipName + "\n");
                 LinuxAppImageUpdater.Drop(Path.Combine(data, "updates"));
                 bool mismatch = false;
                 try { Prepare(good, data, new Version(0, 9, 0), installed, zipName, trusted); } catch (AppImageUpdateException error) { mismatch = error.Message.Contains("checksum", StringComparison.Ordinal); }

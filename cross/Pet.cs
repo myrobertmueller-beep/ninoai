@@ -587,11 +587,11 @@ namespace CapriDesktop
         internal const string FreeKeySteps = "Make a key on NVIDIA's page and copy it. Open Mainframe > BRAIN > Change > NVIDIA and paste it.";
         internal const string DiscordPage = "https://discord.gg/capridesktop";
         internal const string HelpPage = "https://capriai.app/help/";
-        private const string IssuesPage = "https://github.com/lachydotmcg/capri-desktop/issues";
+        private const string IssuesPage = "https://github.com/myrobertmueller-beep/ninoai/issues";
         // She checks GitHub's latest release now and then. Started from the Linux AppImage she downloads it and offers a
         // restart (LinuxAppImageUpdater), and so does her Capri.app on a Mac (MacAppUpdater); a tarball or a package gets its page.
-        private const string LatestRelease = "https://api.github.com/repos/lachydotmcg/capri-desktop/releases/latest";
-        private const string ReleasesPage = "https://github.com/lachydotmcg/capri-desktop/releases/latest";
+        private const string LatestRelease = "https://api.github.com/repos/myrobertmueller-beep/ninoai/releases/latest";
+        private const string ReleasesPage = "https://github.com/myrobertmueller-beep/ninoai/releases/latest";
         // Windows' ten steps. Her saved size is in pixels, and the six older steps are all still here, so a saved size keeps its look.
         internal static readonly double[] Sizes = { 140, 170, 200, 240, 280, 320, 380, 440, 500, 560 };
         internal static readonly string[] SizeNames = { "Tiny", "Small", "Small+", "Medium", "Medium+", "Large", "Large+", "Huge", "Huge+", "Giant" };
@@ -1624,7 +1624,7 @@ namespace CapriDesktop
                 }
                 return null;
             }
-            updatePage = found.Page != null && found.Page.StartsWith("https://github.com/lachydotmcg/capri-desktop/releases/", StringComparison.Ordinal) ? found.Page : ReleasesPage;
+            updatePage = found.Page != null && found.Page.StartsWith("https://github.com/myrobertmueller-beep/ninoai/releases/", StringComparison.Ordinal) ? found.Page : ReleasesPage;
             if (updateItem == null)
             {
                 updateItem = Tipped(new MenuItem(), "Get the newer Capri");
