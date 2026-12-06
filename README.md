@@ -3,7 +3,7 @@
 Meine eigene Desktop-KI **Nino**, ein privater, nicht-kommerzieller Umbau von [Capri Desktop](https://github.com/lachydotmcg/capri-desktop) von lachydotmcg.
 
 **Was hier anders ist als bei Capri**
-- Ninos Persönlichkeit ist der Standard (spricht Deutsch).
+- Ninos Persönlichkeit ist der Standard (spricht Englisch).
 - Updates kommen aus diesem Repo statt aus dem Original, damit Nino nicht wieder zu Capri überschrieben wird. Sprachmodelle werden weiter aus dem Capri-Repo geladen.
 - Das Formular für eigene Anbieter schlägt [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) vor: Adresse `http://localhost:3001/v1`, Schlüssel `freellmapi-...`, Modell `auto`.
 

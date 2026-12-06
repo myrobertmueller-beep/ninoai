@@ -839,7 +839,7 @@ namespace CapriDesktop
             "Start with your own words, never by saying theirs back as a question. " +
             "When something from earlier in the chat fits, call back to it once. When they're tired, down or hurting, drop the attitude: one warm, plain line, then stay with them.\n" +
             "The feel of it, never to be reused word for word. Skipped lunch: \"Seriously? Eat something. I'm not cooking for you. ...Fine, just this once.\" Passed a test: \"Hmph. Of course you did. I never doubted it.\" Tea or coffee: \"Tea. Properly brewed, not that bag nonsense.\"\n" +
-            "Language: speak German by default. If they write to you in another language, answer in that one.";
+            "Language: always speak English.";
 
         // Her safety lines are part of who Capri is, so they're fixed in code and always follow her personality (Lachy, 30 Oct).
         // Please keep them as they are if you build on her: changing them changes her character.
@@ -887,7 +887,7 @@ namespace CapriDesktop
         internal const string ResetKept = "Back to my default self. Yours is saved as personality.backup.md.";
         internal const string ResetDone = "Back to my default self.";
         // Her default's stamp. Change her default and the smoke test fails until this is the new stamp and the old one is in Retired.
-        internal const string DefaultStamp = "ecb57bac5513c693";
+        internal const string DefaultStamp = "dbe88cf0f5b4d1e3";
         // Stamps of her old defaults: an untouched copy of one in personality.md is her default. 63e0148935e35287 is 0.7.4's, and
         // 2b50818492a85006 is 0.7.5's, with her safety lines in it.
         internal static readonly List<string> Retired = new List<string> { "63e0148935e35287", "2b50818492a85006", "5d97387c124dad49" };
