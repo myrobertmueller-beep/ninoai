@@ -6496,7 +6496,7 @@ namespace CapriDesktop
                 customNameLabel = Caption("Name", 372, 138, 180, 18, Mainframe.Type(9f), Rose);
                 customNameBox = Input(372, 158, 186, "FreeLLMAPI", "Custom provider name");
                 customAddressLabel = Caption("Address", 566, 138, 190, 18, Mainframe.Type(9f), Rose);
-                customAddressBox = Input(566, 158, 190, "http://localhost:3001/v1", "Provider base URL");
+                customAddressBox = Input(566, 158, 190, "http://127.0.0.1:31415/v1", "Provider base URL");
                 customKeyLabel = Caption("Key", 372, 192, 384, 18, Mainframe.Type(9f), Rose);
                 customKeyBox = Input(372, 212, 384, "freellmapi-... key. Blank keeps saved.", "Provider API key, optional");
                 customKeyBox.Box.UseSystemPasswordChar = true;
@@ -6537,7 +6537,7 @@ namespace CapriDesktop
 
             internal void Fill()
             {
-                selectedId = BrainProviders.ResolveSheetSelection(selectedId, owner.capri.BrainProviderId(), pendingCloudKind, selectedId == "new-custom", null);
+                selectedId = BrainProviders.ResolveSheetSelection(selectedId, owner.capri.BrainProviderId(), pendingCloudKind, selectedId == "new-custom", new Preferences { ProviderEndpoints = owner.capri.CustomEndpoints });
                 Sync();
             }
 
@@ -6621,7 +6621,7 @@ namespace CapriDesktop
                 {
                     ProviderEndpointEntry[] endpoints = owner.capri.CustomEndpoints;
                     string active = owner.capri.BrainProviderId();
-                    selectedId = BrainProviders.ResolveSheetSelection(selectedId, active, pendingCloudKind, selectedId == "new-custom", null);
+                    selectedId = BrainProviders.ResolveSheetSelection(selectedId, active, pendingCloudKind, selectedId == "new-custom", new Preferences { ProviderEndpoints = endpoints });
                     RebuildRows(endpoints, active);
 
                     bool isCloud = BrainProviders.ValidCloudKind(selectedId);

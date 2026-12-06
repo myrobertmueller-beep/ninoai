@@ -5,7 +5,7 @@ Meine eigene Desktop-KI **Nino**, ein privater, nicht-kommerzieller Umbau von [C
 **Was hier anders ist als bei Capri**
 - Ninos Persönlichkeit ist der Standard (spricht Englisch).
 - Updates kommen aus diesem Repo statt aus dem Original, damit Nino nicht wieder zu Capri überschrieben wird. Sprachmodelle werden weiter aus dem Capri-Repo geladen.
-- Das Formular für eigene Anbieter schlägt [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) vor: Adresse `http://localhost:3001/v1`, Schlüssel `freellmapi-...`, Modell `auto`.
+- Das Formular für eigene Anbieter schlägt [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) vor: Adresse `http://127.0.0.1:31415/v1` (Desktop-App), Schlüssel `freellmapi-...`, Modell `auto`.
 
 **Lizenz:** Capri steht unter der [PolyForm Noncommercial License 1.0.0](LICENSE.md). Dieser Umbau ist ebenfalls nur für nicht-kommerzielle Nutzung. Alle Rechte an Capri liegen bei den Capri-Entwicklern. Nino ist eine Figur aus „The Quintessential Quintuplets“; dies ist ein inoffizielles Fanprojekt ohne Verbindung zu den Rechteinhabern.
 
